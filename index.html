@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#762d39">
+<title>Een seafood date voor twee ♥</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#f8dfcf;color:#702b36;font-family:Georgia,'Times New Roman',serif;background-image:radial-gradient(#d79383 0.8px,transparent 0.8px);background-size:18px 18px}
+main{min-height:100vh;display:grid;place-items:center;padding:32px 16px}
+.ticket{width:min(100%,520px);position:relative;background:#fff3df;border:1px solid #bc7466;border-radius:26px;box-shadow:0 18px 45px #772e3926,0 3px 0 #c98976;overflow:hidden}
+.inner{padding:27px 28px 25px;text-align:center}
+.eyebrow,.small,button,.tag{font-family:Arial,sans-serif}
+.eyebrow{font-size:11px;letter-spacing:.24em;font-weight:700;text-transform:uppercase;display:flex;justify-content:center;align-items:center;gap:12px}
+.eyebrow:before,.eyebrow:after{content:'';height:1px;width:27px;background:#ae6c5e}
+h1{font-size:clamp(38px,9vw,64px);line-height:.91;letter-spacing:-.06em;margin:19px 0 0;font-weight:normal}
+h1 em{font-weight:normal;color:#b74544}
+.art{display:block;width:100%;height:auto;margin:8px auto 0;overflow:visible}
+.tag{display:inline-block;background:#7d3039;color:#fff4df;border-radius:40px;padding:7px 15px;font-size:12px;font-weight:700;letter-spacing:.13em;transform:rotate(-3deg);margin-top:-7px}
+.message{font-size:18px;line-height:1.55;margin:20px auto 19px;max-width:380px}
+.tear{position:relative;border-top:2px dashed #c58a76;margin:0 -28px 22px}
+.tear:before,.tear:after{content:'';position:absolute;top:-11px;width:20px;height:20px;border-radius:50%;background:#f8dfcf;border:1px solid #bc7466}
+.tear:before{left:-11px}.tear:after{right:-11px}
+button{border:0;border-radius:50px;background:#a73643;color:white;font-size:17px;font-weight:700;padding:16px 27px;cursor:pointer;box-shadow:0 4px 0 #762d39;transition:transform .15s,background .15s}
+button:hover{background:#882d39;transform:translateY(-2px)}
+button:focus-visible{outline:3px solid #762d39;outline-offset:5px}
+.small{font-size:13px;margin:15px 0 0;color:#81434a}
+#claimed{background:#f4d7c6;border:1px solid #bd7867;border-radius:16px;padding:15px;line-height:1.5;font-size:18px}
+#claimed strong{display:block;font-size:24px}
+[hidden]{display:none!important}
+.heart{color:#b74544}
+.spark{animation:glow 2.8s ease-in-out infinite;transform-origin:center}
+@keyframes glow{50%{opacity:.45}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:380px){.inner{padding:22px 18px}.tear{margin-left:-18px;margin-right:-18px}.message{font-size:16px}}
+</style>
+</head>
+<body>
+<main>
+<article class="ticket" aria-label="Cadeaubon voor een seafood date">
+<div class="inner">
+<div class="eyebrow">Een cadeautje voor jou</div>
+<h1>Seafood <em>date</em><br>voor twee</h1>
+<svg class="art" viewBox="0 0 440 250" role="img" aria-label="Geïllustreerde seafood boil met garnalen, maïs en citroen">
+<defs>
+<linearGradient id="pan" x2="0.2" y2="1"><stop stop-color="#52636a"/><stop offset="1" stop-color="#253b42"/></linearGradient>
+<linearGradient id="shr" x2="1" y2="1"><stop stop-color="#ffab76"/><stop offset=".55" stop-color="#f16f50"/><stop offset="1" stop-color="#bc4438"/></linearGradient>
+<g id="prawn" stroke="#a84032" stroke-width="2" stroke-linejoin="round">
+<path d="M-21 -12 C-4 -28 24 -22 27 -3 C30 14 12 23 -4 17 C-14 14 -18 6 -13 0 C-9 -5 -3 -3 0 2 C4 8 15 7 15 0 C15 -8 3 -12 -6 -7Z" fill="url(#shr)"/>
+<path d="M-20 -12 L-32 -19 -29 -7 -37 -3 -22 -3 -8 -7Z" fill="#ec694d"/>
+<path d="M-4 -18 L0 -10 M7 -21 L8 -9 M19 -16 L15 -7 M25 -5 L16 -2 M23 8 L14 5 M12 17 L8 8 M0 17 L0 7" fill="none"/>
+<path d="M-26 -13 Q-39 -25 -44 -15 M-26 -9 Q-39 -14 -43 -8" fill="none" stroke-width="1.4"/>
+</g>
+<g id="lemon" stroke="#bb802e" stroke-width="1.5">
+<path d="M-25 0 A25 25 0 0 0 25 0Z" fill="#edb943"/>
+<path d="M-21 2 A21 21 0 0 0 21 2Z" fill="#fff1a0"/>
+<path d="M0 2 L-15 16 M0 2 L0 22 M0 2 L15 16" fill="none"/>
+</g>
+<g id="corn" stroke="#a46a27" stroke-width="1.5">
+<rect x="-24" y="-13" width="48" height="26" rx="12" fill="#f3b742"/>
+<path d="M-16 -12 V12 M-8 -13 V13 M0 -13 V13 M8 -13 V13 M16 -12 V12 M-22 -5 H22 M-22 4 H22" fill="none"/>
+</g>
+</defs>
+<g fill="#b84c43" class="spark"><path d="M39 43 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3Z"/><path d="M397 35 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2Z"/><circle cx="60" cy="31" r="3"/><circle cx="385" cy="69" r="3"/></g>
+<ellipse cx="221" cy="218" rx="156" ry="15" fill="#c47e63" opacity=".23"/>
+<path d="M60 121 Q25 112 26 132 Q29 150 66 153 M377 121 Q416 110 415 132 Q410 151 374 154" fill="none" stroke="#34484e" stroke-width="10"/>
+<path d="M54 132 Q62 205 151 215 Q220 230 292 211 Q366 194 383 132Z" fill="url(#pan)" stroke="#283e46" stroke-width="3"/>
+<ellipse cx="219" cy="129" rx="166" ry="69" fill="#617276" stroke="#283e46" stroke-width="4"/>
+<ellipse cx="219" cy="126" rx="154" ry="58" fill="#a54d32" stroke="#283e46" stroke-width="3"/>
+<g fill="#e58a42" opacity=".75"><circle cx="96" cy="123" r="5"/><circle cx="144" cy="158" r="4"/><circle cx="276" cy="92" r="5"/><circle cx="328" cy="143" r="6"/><circle cx="218" cy="171" r="4"/><circle cx="244" cy="112" r="4"/></g>
+<use href="#corn" transform="translate(145 101) rotate(-23) scale(1.15)"/>
+<use href="#corn" transform="translate(300 150) rotate(-24)"/>
+<use href="#lemon" transform="translate(265 92) rotate(165) scale(1.1)"/>
+<use href="#lemon" transform="translate(113 145) rotate(22)"/>
+<use href="#prawn" transform="translate(191 115) rotate(-25) scale(1.15)"/>
+<use href="#prawn" transform="translate(244 143) rotate(155) scale(1.2)"/>
+<use href="#prawn" transform="translate(318 112) rotate(30) scale(.9)"/>
+<use href="#prawn" transform="translate(163 157) rotate(15) scale(.88)"/>
+<g fill="#627342"><ellipse cx="211" cy="148" rx="6" ry="2.5" transform="rotate(-35 211 148)"/><ellipse cx="281" cy="121" rx="5" ry="2.5"/><ellipse cx="132" cy="123" rx="5" ry="2.5"/></g>
+<path d="M82 170 Q140 214 244 211" fill="none" stroke="#899496" stroke-width="2" opacity=".7"/>
+<path d="M90 189 q-12 5 -19 0 M352 184 q14 5 21 -1" fill="none" stroke="#b94e44" stroke-width="2"/>
+</svg>
+<span class="tag">Geldig voor 2 personen</span>
+<p class="message">Lieve schat, ik trakteer jou op een heerlijke seafood boil samen. Lekker eten, gezelligheid en quality time met jou. <span class="heart">♥</span><br>Jij kiest wanneer we gaan!</p>
+<div class="tear" aria-hidden="true"></div>
+<button id="claim" type="button">♥ &nbsp; Claim mijn seafood date</button>
+<div id="claimed" role="status" hidden><strong>Geclaimd! ♥</strong>Deze seafood date is van ons. Kies maar een dag die jou uitkomt, schat.</div>
+<p class="small">Geen vervaldatum · Redeem wanneer je wilt</p>
+</div>
+</article>
+</main>
+<script>
+document.getElementById('claim').addEventListener('click',function(){
+  this.hidden=true;
+  document.getElementById('claimed').hidden=false;
+});
+</script>
+</body>
+</html>
